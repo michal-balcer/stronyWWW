@@ -3,62 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wyniki turnieju</title>
+    <title>Tabela Wyników Turnieju E-Sportowego - Zimowy Puchar Runeterry 2026</title>
+    
+    <!-- Metadane dokumentu -->
+    <meta name="author" content="Michał Balcer">
+    <meta name="keywords" content="e-sport, turniej, tabela wyników, League of Legends, LoL, gaming, rozgrywki">
+    <meta name="date" content="2026-12-10">
+    
+    <!-- Znaczniki Open Graph (5 typów) -->
+    <meta property="og:title" content="Zimowy Puchar Runeterry 2026 - Tabela Wyników LoL">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://domena.pl/turniej-lol-2026">
+    <meta property="og:image" content="https://domena.pl/images/baner-runeterra.jpg">
+    <meta property="og:description" content="Oficjalna tabela wyników fazy grupowej Zimowego Pucharu Runeterry 2026 w League of Legends. Sprawdź, kto awansował do fazy pucharowej!">
+
+    <!-- Wewnętrzny arkusz stylów CSS (Paleta Hextech / League of Legends) -->
+    <style>
+        /* 1. Cała strona (body) */
+        body {
+            background-color: #010a13; /* Głęboki granat klienta LoL */
+            color: #f0e6d2; /* Jasny pergaminowy tekst */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #c89b3c; /* Klasyczne złoto LoL */
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 30px;
+            text-shadow: 0 2px 10px rgba(200, 155, 60, 0.3);
+        }
+
+        /* 2. Tabela (table) */
+        table {
+            margin: 0 auto;
+            width: 80%;
+            border-collapse: collapse;
+            background-color: #091428; /* Ciemny błękit Hextech */
+            box-shadow: 0 0 25px rgba(10, 200, 185, 0.15); /* Subtelna poświata Hextech */
+        }
+
+        /* 3. Komórki (th, td) */
+        th, td {
+            border: 1px solid #785a28; /* Ciemne, metaliczne złoto na obramowania */
+            padding: 15px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        /* 4. Nagłówek tabeli (th) */
+        th {
+            background-color: #1e2328; /* Ciemny grafit */
+            color: #c8aa6e; /* Jasne złoto */
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-size: 1.05em;
+            border-bottom: 2px solid #c89b3c;
+        }
+
+        /* 5. Efekt interaktywny (tr:hover) */
+        tbody tr:hover {
+            background-color: #0a323c; /* Hextechowy turkus/błękit po najechaniu */
+            color: #ffffff;
+            transition: background-color 0.2s ease-in-out;
+        }
+
+        /* Stylowanie stopki tabeli */
+        tfoot td {
+            background-color: #050c16;
+            color: #0ac8b9; /* Energetyczny błękit Hextech dla wyróżnienia komunikatu */
+            font-style: italic;
+            font-weight: bold;
+            padding: 18px;
+            border-top: 2px solid #785a28;
+        }
+    </style>
 </head>
 <body>
-    <h1>Wiśniowa championship 2026</h1>
-    <table>
-        <tr>
-            <th>Nazwa drużyny</th>
-            <th>średnia wyników drużyny</th>
-            <th>łączny wynik drużyny</th>
-            <th>najwyższy indywidualny wynik</th>
-            <th>Miejsce</th>
 
-        </tr>
-        <tr>
-            <td>awgf</td>
-            <td>7</td>
-            <td>49</td>
-            <td>12</td>
-            <td>3</td>
-        </tr>
-         <tr>
-            <td>awgf</td>
-            <td>4</td>
-            <td>35</td>
-            <td>9</td>
-            <td>5</td>
-        </tr>
-         <tr>
-            <td>awgf</td>
-            <td>2</td>
-            <td>30</td>
-            <td>25</td>
-            <td>6</td>
-        </tr>
-         <tr>
-            <td>awgf</td>
-            <td>7</td>
-            <td>49</td>
-            <td>12</td>
-            <td>3</td>
-        </tr>
-         <tr>
-            <td>awgf</td>
-            <td>7</td>
-            <td>49</td>
-            <td>12</td>
-            <td>3</td>
-        </tr>
-         <tr>
-            <td>awgf</td>
-            <td>7</td>
-            <td>49</td>
-            <td>12</td>
-            <td>3</td>
-        </tr>
-        
+    <!-- Nagłówek główny -->
+    <h1>Zimowy Puchar Runeterry 2026 – Tabela Wyników</h1>
+
+    <!-- Tabela wyników (5 kolumn, 7 wierszy łącznie) -->
+    <table>
+        <thead>
+            <tr>
+                <th>Miejsce</th>
+                <th>Nazwa Drużyny</th>
+                <th>Rozegrane Mecze</th>
+                <th>Wygrane / Przegrane</th>
+                <th>Punkty</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1.</td>
+                <td>Demacia Vanguard</td>
+                <td>5</td>
+                <td>5 / 0</td>
+                <td>15 pkt</td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td>Noxus Empire</td>
+                <td>5</td>
+                <td>4 / 1</td>
+                <td>12 pkt</td>
+            </tr>
+            <tr>
+                <td>3.</td>
+                <td>Ionia Spirit</td>
+                <td>5</td>
+                <td>3 / 2</td>
+                <td>9 pkt</td>
+            </tr>
+            <tr>
+                <td>4.</td>
+                <td>Piltover Hex</td>
+                <td>5</td>
+                <td>2 / 3</td>
+                <td>6 pkt</td>
+            </tr>
+            <tr>
+                <td>5.</td>
+                <td>Freljord Frost</td>
+                <td>5</td>
+                <td>1 / 4</td>
+                <td>3 pkt</td>
+            </tr>
+            <tr>
+                <td>6.</td>
+                <td>Shadow Isles</td>
+                <td>5</td>
+                <td>0 / 5</td>
+                <td>0 pkt</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">GG WP! Dziękujemy wszystkim przywoływaczom za udział. Najlepsze 4 drużyny awansują do fazy Play-Off (II etap) na Summoner's Rift, która odbędzie się 20 grudnia 2026 roku!</td>
+            </tr>
+        </tfoot>
     </table>
+
 </body>
 </html>
